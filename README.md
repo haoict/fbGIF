@@ -22,7 +22,7 @@ Cross-compiling Framebuffer Animations for your target embedded system is straig
 1. Setup a target for Rust:
 
 ```bash
-rustup target add armv5te-unknown-linux-musleabi
+rustup target add aarch64-unknown-linux-gnu
 ```
 
 2. Clone the repository:
@@ -41,14 +41,14 @@ mkdir .cargo
 4. Edit _.cargo/config.toml_ file. Example file content:
 
 ```toml
-[target.armv5te-unknown-linux-musleabi]
-linker = "rust-lld"
+[target.aarch64-unknown-linux-gnu]
+linker = "aarch64-linux-gnu-gcc"
 ```
 
 5. Build the project:
 
 ```bash
-cargo build --target=armv5te-unknown-linux-musleabi --release
+cargo build --target=aarch64-unknown-linux-gnu --release
 ```
 
 ## Deployment
@@ -58,7 +58,7 @@ Deployment of Framebuffer Animations depends on your specific embedded system an
 1. Transfer the built binary to your embedded device:
 
 ```bash
-scp target/armv5te-unknown-linux-musleabi/release/fba root@192.168.10.100:/usr/bin/
+scp target/aarch64-unknown-linux-gnu/release/fba root@192.168.10.100:/usr/bin/
 ```
 
 2. Transfer example images:
