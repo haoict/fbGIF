@@ -11,7 +11,7 @@ const HELP: &str = "\
 Framebuffer GIF animation player
 
 USAGE:
-  fba [OPTIONS] --number NUMBER [INPUT]
+  fbgif [OPTIONS] --number NUMBER [INPUT]
 
 FLAGS:
   -h, --help                Prints help information

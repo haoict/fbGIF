@@ -36,7 +36,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "fba"
+name = "fbgif"
 version = "0.2.0"
 dependencies = [
  "framebuffer",

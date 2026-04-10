@@ -1,5 +1,5 @@
 [package]
-name = "fba"
+name = "fbgif"
 version = "0.2.0"
 authors = ["Paweł Knioła <pawel.kn@gmail.com>"]
 edition = "2021"

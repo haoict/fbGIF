@@ -58,7 +58,7 @@ Deployment of Framebuffer Animations depends on your specific embedded system an
 1. Transfer the built binary to your embedded device:
 
 ```bash
-scp target/aarch64-unknown-linux-gnu/release/fba root@192.168.10.100:/usr/bin/
+scp target/aarch64-unknown-linux-gnu/release/fbgif root@192.168.10.100:/usr/bin/
 ```
 
 2. Transfer example images:
@@ -83,7 +83,7 @@ crw-rw----    1 root     root       29,   0 Jan  1  1970 /dev/fb0
 5. Run the example on your embedded device:
 
 ```bash
-fba --device /dev/fb0 --interval 10 --once --center /root/images/spaceship-640x480.gif
+fbgif --device /dev/fb0 --interval 10 --once --center /root/images/spaceship-640x480.gif
 ```
 
 Enjoy your GIF animations on your embedded display!
